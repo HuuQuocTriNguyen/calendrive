@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# New
+tailwind.config.js 
+package-lock.json
+
