@@ -1,5 +1,9 @@
+import { styled } from "nativewind";
 import { Text, View } from "react-native";
+import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
 import "../../global.css";
+
+const SafeAreaView = styled(RNSafeAreaView);
 
 export default function App() {
   return (
@@ -10,3 +14,4 @@ export default function App() {
     </View>
   );
 }
+
